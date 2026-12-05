@@ -1,6 +1,3 @@
-
-<br>
-
 ## 🛠️ Tech Stacks
 
 ### 💻 Back-end
